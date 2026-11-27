@@ -1,0 +1,17 @@
+Primary 19:
+always_protected_ucb vs ucb: fleet 5.9842 vs 6.1316; difference -0.1474; CI [-0.26842105 -0.04736842]; instance W/T/L 6/13/0; p=0.0272812; lex W/T/L 75/45/70; equal-fleet distance difference 10.6890 (n=160)
+always_protected_ucb vs random: fleet 5.9842 vs 6.0421; difference -0.0579; CI [-1.26315789e-01  1.46081977e-18]; instance W/T/L 6/10/3; p=0.103177; lex W/T/L 91/37/62; equal-fleet distance difference 2.1162 (n=162)
+Holm-adjusted p-values: {'ucb': np.float64(0.054562342955235994), 'random': np.float64(0.10317688009302876)}
+All 22:
+always_protected_ucb vs ucb: fleet 7.1318 vs 7.2682; difference -0.1364; CI [-0.24090909 -0.04545455]; instance W/T/L 7/15/0; p=0.0177559; lex W/T/L 89/55/76; equal-fleet distance difference 8.7691 (n=184)
+always_protected_ucb vs random: fleet 7.1318 vs 7.2045; difference -0.0727; CI [-0.14090909 -0.01363636]; instance W/T/L 8/11/3; p=0.0307173; lex W/T/L 105/47/68; equal-fleet distance difference 1.1254 (n=183)
+Holm-adjusted p-values: {'ucb': np.float64(0.0355118452280721), 'random': np.float64(0.0355118452280721)}
+Independent audit: 1120 feasible final routes; 672000 trace rows verified.
+Ablation 56:
+controlled_ucb vs protected_random: fleet 7.8964 vs 7.9571; difference -0.0607; CI [-0.10714286 -0.01964286]; instance W/T/L 20/30/6; p=0.0110224; lex W/T/L 284/108/168; equal-fleet distance difference -6.5079 (n=467)
+Holm-adjusted p-values: {'protected_random': np.float64(0.011022383553934355)}
+controlled_ucb RE reducing candidates: 230 mean ALNS time: 36.845619446428564
+protected_random RE reducing candidates: 193 mean ALNS time: 36.37540089285715
+C fleet difference: -0.00588235294117645
+R fleet difference: -0.0782608695652165
+RC fleet difference: -0.09375

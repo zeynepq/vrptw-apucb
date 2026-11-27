@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+.DS_Store
+.env
+.env.*
+/main_experiment/data/solomon-100.zip
+/controlled_ablation/data/solomon-100.zip
+/main_experiment/results/
+/controlled_ablation/results/
+/analysis/generated_figures/
+
+/solomon-100.zip
