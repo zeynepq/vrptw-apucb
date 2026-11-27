@@ -72,6 +72,10 @@ python -m unittest discover -s analysis -p 'test_*.py'
 
 The ablation integration smoke test requires the actual ALNS 7.0.0 dependency and the original Solomon archive. See the validation report for what was executed in the packaging environment.
 
-## Citation and license
+## Citation
 
-Pre-publication draft for author review. Add the accepted article citation, authors, release DOI (if applicable), and an author-approved software license before public release. No license is granted by this draft. The third-party Solomon dataset is not covered by a future software license.
+Citation information will be provided upon publication of the associated article.
+
+## License
+
+The software license will be specified before the public release of this repository. The Solomon benchmark instances are subject to their respective distribution terms.
